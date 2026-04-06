@@ -1,5 +1,5 @@
 🕹️ Arkanoid Demo
-¡Bienvenidos al Arkanoid Demo! Esta es una recreación del legendario juego de arcade, cuyo paso a paso lo saqué de un video de Midudev donde el objetivo es simple pero adictivo: destruir todos los ladrillos usando una bola y una plataforma móvil, evitando que la bola caiga al vacío.
+¡Bienvenidos al Arkanoid Demo! Esta es una recreación del legendario juego de arcade, cuyo paso a paso lo saqué de un video de Midudev, donde el objetivo es simple pero adictivo: destruir todos los ladrillos usando una bola y una plataforma móvil, evitando que la bola caiga al vacío.
 
 🚀 Características
 Física de Rebote: Mecánicas precisas de colisión entre la bola, la paleta y los bloques.
@@ -15,15 +15,13 @@ Para el desarrollo de este proyecto se utilizaron las siguientes herramientas:
 
 HTML5 (Canvas): Para el renderizado de los gráficos 2D.
 
-CSS3: Estilizado de la interfaz y el contenedor del juego.
-
 JavaScript (ES6+): Toda la lógica del juego, detección de colisiones y manejo de estados.
 
 🎮 Cómo Jugar
 Clona el repositorio:
 
 Bash
-git clone https://github.com/tu-usuario/tu-repositorio.git
+git clone https://github.com/maxigottig/arkanoid-demo.git
 Abre el archivo principal:
 Simplemente abre el archivo index.html en tu navegador favorito.
 
